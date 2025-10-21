@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WYSOCKYY BEATS</title>
+<style>
+  body{font-family:system-ui,Arial,sans-serif;margin:0;background:#0b1020;color:#e6eef6}
+  .wrap{max-width:860px;margin:32px auto;padding:16px}
+  h1{margin:0 0 8px}
+  .item{background:#121831;border-radius:12px;padding:12px;margin:10px 0}
+  .row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .title{font-weight:700}
+  .tag{opacity:.7}
+  audio{width:100%;margin-top:8px}
+  a.btn{display:inline-block;padding:8px 12px;background:#1f263f;border-radius:8px;color:#e6eef6;text-decoration:none;margin-top:8px}
+</style>
+<div class="wrap">
+  <h1>WYSOCKYY BEATS</h1>
+  <p>Wybierz i odsłuchaj. Napisz po licencję / wav / trackout.</p>
+
+  <!-- PRZYKŁADOWE POZYCJE — PODMIEŃ NA SWOJE -->
+  <div class="item">
+    <div class="row">
+      <div class="title">Chillwave 1 <span class="tag">• 90 BPM • chill/lofi</span></div>
+      <div class="tag">20€</div>
+    </div>
+    <audio controls src="beats/chillwave1.mp3"></audio>
+    <a class="btn" href="beats/chillwave1.mp3" download>Pobierz MP3 (promo)</a>
+  </div>
+
+  <div class="item">
+    <div class="row">
+      <div class="title">Trap Hammer <span class="tag">• 140 BPM • trap</span></div>
+      <div class="tag">35€</div>
+    </div>
+    <audio controls src="https://twojcdn.example.com/trap_hammer_preview.mp3"></audio>
+    <a class="btn" href="https://twojcdn.example.com/trap_hammer_full.mp3">Kup/Pobierz</a>
+  </div>
+
+  <!-- DODAWAJ KOLEJNE BLOKI .item -->
+</div>
